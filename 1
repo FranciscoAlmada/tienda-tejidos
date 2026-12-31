@@ -1,1 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mompat Crochet | Tejidos artesanales a pedido</title>
+  <meta name="description" content="Mompat Crochet: tejidos artesanales a pedido para adultos, jóvenes, niños y bebés. Suéteres, gorros, guantes, llaveros y más." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
 
+  <!-- Barra de navegación -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">Mompat <span>Crochet</span></a>
+      <nav class="nav-links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#cuidados">Cuidados</a>
+        <a href="#contacto" class="btn btn-sm">Encargar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Portada / Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Hecho a mano • Trabajos a pedido</span>
+        <h1>Tejidos con calidez, hechos a tu medida.</h1>
+        <p>
+          En <strong>Mompat Crochet</strong> creamos prendas y accesorios tejidos a mano para
+          <strong>bebés, niños, jóvenes y adultos</strong>: desde suéteres y gorros hasta guantes y llaveros personalizados.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn">Ver catálogo</a>
+          <a id="hero-whatsapp" href="#" target="_blank" rel="noopener" class="btn btn-outline">
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-image-placeholder">
+          <span>Acá va una foto principal de un tejido destacado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo con filtros -->
+  <section id="catalogo" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Catálogo de tejidos</h2>
+        <p>Elegí una categoría para explorar ideas. Casi todo se realiza a pedido en el color y talle que prefieras.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="adultos">Adultos y jóvenes</button>
+        <button class="filter-btn" data-filter="ninos-bebes">Niños y bebés</button>
+        <button class="filter-btn" data-filter="accesorios">Gorros, guantes y más</button>
+        <button class="filter-btn" data-filter="llaveros">Llaveros y detalles</button>
+      </div>
+
+      <!-- Grilla de productos (se carga desde script.js) -->
+      <div class="grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Cómo encargar -->
+  <section id="como-pedir" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>¿Cómo hacer un pedido?</h2>
+        <p>Al ser tejidos artesanales a pedido, cada pieza se coordina personalmente para que quede tal cual la imaginás.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Elegí el modelo</h3>
+          <p>Mirá el catálogo o mandanos una foto de referencia del tejido que te gustaría encargar.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Coordinamos talle y color</h3>
+          <p>Definimos medidas, tipo de hilado y colores disponibles por WhatsApp.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Tiempo de tejido y entrega</h3>
+          <p>Según la complejidad (un llavero o un suéter), te confirmamos la fecha estimada y coordinamos la entrega.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuidados -->
+  <section id="cuidados" class="section">
+    <div class="container">
+      <div class="care-box">
+        <div>
+          <h2>Cuidado de tus tejidos</h2>
+          <p>Para que tus prendas y accesorios de crochet se mantengan lindos por mucho tiempo:</p>
+        </div>
+        <ul class="care-list">
+          <li><strong>Lavar a mano</strong> con agua fría y jabón neutro.</li>
+          <li><strong>No retorcer</strong> ni usar lavandina; escurrir suavemente con una toalla.</li>
+          <li><strong>Secar en plano</strong> sobre una superficie limpia y a la sombra.</li>
+          <li><strong>Guardar doblado</strong> (evitá colgar suéteres para que no se estiren).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto / Footer -->
+  <footer id="contacto" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo footer-logo">Mompat <span>Crochet</span></a>
+        <p>Tejidos artesanales a pedido para todas las edades. Consultanos sin compromiso por tu próxima prenda o regalo.</p>
+      </div>
+      <div class="footer-actions">
+        <a id="footer-whatsapp" href="#" target="_blank" rel="noopener" class="btn">
+          Escribir por WhatsApp
+        </a>
+        <a href="https://www.instagram.com/mompat_prendas_y_tejidos/?hl=es-la" target="_blank" rel="noopener" class="btn btn-outline-light">
+          Seguinos en Instagram
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Mompat Crochet. Hecho a mano con dedicación.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a id="float-whatsapp" class="whatsapp-float" href="#" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">
+    WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
